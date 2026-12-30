@@ -2,11 +2,11 @@
 
 **Senior Full-Stack Engineer · Frontend Specialist** — I build fast, SEO-first products with Next.js, React and React Native.
 
-- 🚀 Founder & Lead Engineer at **[Munkai](https://www.munkai.art)** — Africa's Read-to-Earn literature platform
-- 🎓 Full-Stack Engineer at **[Izesan](https://izesan.com)** — rebuilt the platform's backend in Next.js + TypeScript for 500+ learners
-- 💜 Building **[Sapphic Effect](https://sapphiceffect.com)** — a community home for GL fans
-- 🤝 Open to full-time roles (remote) and interesting collaborations
-- 🎵 Fun fact: my code ships best with a lofi playlist on
+- 🚀 Founder & Lead Engineer at **[Munkai](https://www.munkai.art)** — Africa's Read-to-Earn literature platform.
+- 🎓 Full-Stack Engineer at **[Izesan](https://izesan.com)** — rebuilt the platform's backend in Next.js + TypeScript for 500+ learners.
+- 💜 Building **[Sapphic Effect](https://sapphiceffect.com)** — a community home for GL fans.
+- 🤝 Open to full-time roles (remote) and interesting collaborations.
+- 🎵 Fun fact: my code ships best with a lofi playlist on.
 
 ## ✨ Featured work
 
